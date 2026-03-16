@@ -5,7 +5,7 @@ import { Card, CardContent } from "@/components/ui/card";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Contactez l\u2019\u00e9quipe Alfred. Nous sommes l\u00e0 pour r\u00e9pondre \u00e0 toutes vos questions.",
+  description: "Contactez l’équipe Alfred. Nous sommes là pour répondre à toutes vos questions.",
 };
 
 export default function ContactPage() {
@@ -17,7 +17,7 @@ export default function ContactPage() {
             Contactez-nous
           </h1>
           <p className="mt-4 text-lg text-muted-foreground">
-            Une question sur Alfred ? Notre \u00e9quipe vous r\u00e9pond rapidement.
+            Une question sur Alfred ? Notre équipe vous répond rapidement.
           </p>
         </div>
       </section>
@@ -63,11 +63,11 @@ export default function ContactPage() {
                   name="properties"
                   className="w-full rounded-lg border border-input bg-background px-4 py-3 text-sm transition-colors focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"
                 >
-                  <option value="">S\u00e9lectionnez...</option>
+                  <option value="">Sélectionnez...</option>
                   <option value="1">1 logement</option>
-                  <option value="2-4">2 \u00e0 4 logements</option>
-                  <option value="5-9">5 \u00e0 9 logements</option>
-                  <option value="10-19">10 \u00e0 19 logements</option>
+                  <option value="2-4">2 à 4 logements</option>
+                  <option value="5-9">5 à 9 logements</option>
+                  <option value="10-19">10 à 19 logements</option>
                   <option value="20+">20+ logements</option>
                 </select>
               </div>
@@ -111,7 +111,7 @@ export default function ContactPage() {
                 <div>
                   <h3 className="font-semibold text-foreground">Chat</h3>
                   <p className="mt-1 text-sm text-muted-foreground">
-                    Disponible via le chat en bas \u00e0 droite
+                    Disponible via le chat en bas à droite
                   </p>
                 </div>
               </CardContent>
@@ -121,9 +121,9 @@ export default function ContactPage() {
               <CardContent className="flex items-start gap-4 p-6">
                 <Clock className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
                 <div>
-                  <h3 className="font-semibold text-foreground">Temps de r\u00e9ponse</h3>
+                  <h3 className="font-semibold text-foreground">Temps de réponse</h3>
                   <p className="mt-1 text-sm text-muted-foreground">
-                    Moins de 24h en jours ouvr\u00e9s
+                    Moins de 24h en jours ouvrés
                   </p>
                 </div>
               </CardContent>

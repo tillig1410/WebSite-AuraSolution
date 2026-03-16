@@ -12,7 +12,7 @@ export function Hero() {
           <div>
             <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
               <Bot className="h-4 w-4" />
-              Agent IA pour locations courte dur\u00e9e
+              Agent IA pour locations courte durée
             </div>
 
             <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl lg:text-6xl">
@@ -23,8 +23,8 @@ export function Hero() {
             </h1>
 
             <p className="mt-6 max-w-lg text-lg text-muted-foreground">
-              Alfred r\u00e9pond instantan\u00e9ment \u00e0 vos voyageurs sur WhatsApp, Messenger,
-              Telegram et SMS. Z\u00e9ro configuration, transparence totale. Vous
+              Alfred répond instantanément à vos voyageurs sur WhatsApp, Messenger,
+              Telegram et SMS. Zéro configuration, transparence totale. Vous
               restez aux commandes.
             </p>
 
@@ -33,7 +33,7 @@ export function Hero() {
                 href="/#tarifs"
                 className={buttonVariants({ size: "lg", className: "gap-2" })}
               >
-                D\u00e9couvrir les tarifs
+                Découvrir les tarifs
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
@@ -41,7 +41,7 @@ export function Hero() {
                 className={buttonVariants({ variant: "outline", size: "lg", className: "gap-2" })}
               >
                 <MessageCircle className="h-4 w-4" />
-                Voir les fonctionnalit\u00e9s
+                Voir les fonctionnalités
               </Link>
             </div>
 
@@ -52,7 +52,7 @@ export function Hero() {
               </div>
               <div className="flex items-center gap-2">
                 <div className="h-2 w-2 rounded-full bg-green-500" />
-                Pr\u00eat en 2 min
+                Prêt en 2 min
               </div>
               <div className="flex items-center gap-2">
                 <div className="h-2 w-2 rounded-full bg-green-500" />
@@ -79,19 +79,19 @@ export function Hero() {
                   Bonjour ! Quel est le code Wi-Fi ?
                 </div>
                 <div className="ml-auto rounded-2xl rounded-tr-sm bg-primary p-3 text-sm text-white max-w-[80%]">
-                  Le Wi-Fi est &laquo;&nbsp;MaisonDuLac2024&nbsp;&raquo;. Vous le trouverez aussi sur le frigo. Bon s\u00e9jour !
+                  Le Wi-Fi est &laquo;&nbsp;MaisonDuLac2024&nbsp;&raquo;. Vous le trouverez aussi sur le frigo. Bon séjour !
                 </div>
                 <div className="rounded-2xl rounded-tl-sm bg-slate-100 p-3 text-sm max-w-[80%]">
-                  Merci ! O\u00f9 sont les serviettes ?
+                  Merci ! Où sont les serviettes ?
                 </div>
                 <div className="ml-auto rounded-2xl rounded-tr-sm bg-primary p-3 text-sm text-white max-w-[80%]">
-                  Dans le placard de la salle de bain, \u00e9tag\u00e8re du haut. N&apos;h\u00e9sitez pas si vous avez d&apos;autres questions !
+                  Dans le placard de la salle de bain, étagère du haut. N&apos;hésitez pas si vous avez d&apos;autres questions !
                 </div>
               </div>
 
               <div className="mt-4 flex items-center gap-2 rounded-full border bg-slate-50 px-4 py-2 text-sm text-muted-foreground">
                 <MessageCircle className="h-4 w-4" />
-                R\u00e9ponse automatique en 3s...
+                Réponse automatique en 3s...
               </div>
             </div>
           </div>

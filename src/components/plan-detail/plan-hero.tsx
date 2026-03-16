@@ -24,7 +24,7 @@ export function PlanHero({ plan }: PlanHeroProps) {
         </h1>
         <p className="mt-4 text-lg text-muted-foreground">{plan.tagline}</p>
         <p className="mt-2 text-sm text-muted-foreground">
-          Id\u00e9al pour : {plan.target}
+          Idéal pour : {plan.target}
         </p>
       </div>
     </section>

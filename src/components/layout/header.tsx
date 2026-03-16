@@ -8,9 +8,9 @@ import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/s
 
 const NAV_LINKS = [
   { href: "/", label: "Accueil" },
-  { href: "/#fonctionnalites", label: "Fonctionnalit\u00e9s" },
+  { href: "/#fonctionnalites", label: "Fonctionnalités" },
   { href: "/#tarifs", label: "Tarifs" },
-  { href: "/a-propos", label: "\u00c0 propos" },
+  { href: "/a-propos", label: "À propos" },
   { href: "/contact", label: "Contact" },
 ];
 

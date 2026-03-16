@@ -15,10 +15,10 @@ export function PlanCta({ plan }: PlanCtaProps) {
     <section className="bg-slate-50 py-16">
       <div className="mx-auto max-w-2xl px-4 text-center sm:px-6 lg:px-8">
         <h2 className="text-2xl font-bold text-foreground">
-          Pr\u00eat \u00e0 commencer avec le plan {plan.name} ?
+          Prêt à commencer avec le plan {plan.name} ?
         </h2>
         <p className="mt-3 text-muted-foreground">
-          \u00c0 partir de{" "}
+          À partir de{" "}
           <span className="font-semibold text-foreground">
             {formatPrice(plan.basePrice)}
           </span>{" "}

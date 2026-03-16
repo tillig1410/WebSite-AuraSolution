@@ -3,9 +3,9 @@ import { Heart, Lightbulb, Shield, Users } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 
 export const metadata: Metadata = {
-  title: "\u00c0 propos",
+  title: "À propos",
   description:
-    "D\u00e9couvrez l\u2019histoire d\u2019Alfred, l\u2019agent IA qui r\u00e9volutionne la gestion des locations courte dur\u00e9e.",
+    "Découvrez l’histoire d’Alfred, l’agent IA qui révolutionne la gestion des locations courte durée.",
 };
 
 const VALUES = [
@@ -13,7 +13,7 @@ const VALUES = [
     icon: Lightbulb,
     title: "Innovation",
     description:
-      "Nous utilisons les derni\u00e8res avanc\u00e9es en IA pour offrir une exp\u00e9rience fluide et intelligente.",
+      "Nous utilisons les dernières avancées en IA pour offrir une expérience fluide et intelligente.",
     color: "text-amber-500",
     bgColor: "bg-amber-100",
   },
@@ -21,23 +21,23 @@ const VALUES = [
     icon: Shield,
     title: "Transparence",
     description:
-      "Le propri\u00e9taire reste toujours aux commandes. Alfred agit, mais ne d\u00e9cide jamais seul.",
+      "Le propriétaire reste toujours aux commandes. Alfred agit, mais ne décide jamais seul.",
     color: "text-blue-500",
     bgColor: "bg-blue-100",
   },
   {
     icon: Heart,
-    title: "Simplicit\u00e9",
+    title: "Simplicité",
     description:
-      "Z\u00e9ro configuration, prise en main imm\u00e9diate. Alfred s\u2019adapte \u00e0 vous, pas l\u2019inverse.",
+      "Zéro configuration, prise en main immédiate. Alfred s’adapte à vous, pas l’inverse.",
     color: "text-rose-500",
     bgColor: "bg-rose-100",
   },
   {
     icon: Users,
-    title: "Proximit\u00e9",
+    title: "Proximité",
     description:
-      "Une \u00e9quipe \u00e0 l\u2019\u00e9coute, un support r\u00e9actif et une communaut\u00e9 de propri\u00e9taires engag\u00e9s.",
+      "Une équipe à l’écoute, un support réactif et une communauté de propriétaires engagés.",
     color: "text-green-500",
     bgColor: "bg-green-100",
   },
@@ -49,10 +49,10 @@ export default function AboutPage() {
       <section className="bg-gradient-to-br from-white via-violet-50/40 to-blue-50/40 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
           <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-            \u00c0 propos d&apos;Alfred
+            À propos d&apos;Alfred
           </h1>
           <p className="mt-4 text-lg text-muted-foreground">
-            N\u00e9 de la frustration des propri\u00e9taires face aux messages r\u00e9p\u00e9titifs
+            Né de la frustration des propriétaires face aux messages répétitifs
             et aux urgences nocturnes.
           </p>
         </div>
@@ -65,20 +65,20 @@ export default function AboutPage() {
               Pourquoi Alfred ?
             </h2>
             <p className="mt-4 text-muted-foreground leading-relaxed">
-              Chaque propri\u00e9taire de location courte dur\u00e9e conna\u00eet ce sc\u00e9nario :
+              Chaque propriétaire de location courte durée connaît ce scénario :
               il est 23h, un voyageur demande le code Wi-Fi. Puis un autre
-              veut savoir o\u00f9 sont les serviettes. Puis un troisi\u00e8me signale un
-              probl\u00e8me avec la machine \u00e0 laver.
+              veut savoir où sont les serviettes. Puis un troisième signale un
+              problème avec la machine à laver.
             </p>
             <p className="mt-4 text-muted-foreground leading-relaxed">
-              Alfred est n\u00e9 pour r\u00e9soudre ce probl\u00e8me. Pas en rempla\u00e7ant le
-              propri\u00e9taire, mais en le lib\u00e9rant des t\u00e2ches r\u00e9p\u00e9titives. Alfred
-              r\u00e9pond aux questions courantes, guide les voyageurs pas \u00e0 pas,
-              et alerte le propri\u00e9taire uniquement quand c\u2019est n\u00e9cessaire.
+              Alfred est né pour résoudre ce problème. Pas en remplaçant le
+              propriétaire, mais en le libérant des tâches répétitives. Alfred
+              répond aux questions courantes, guide les voyageurs pas à pas,
+              et alerte le propriétaire uniquement quand c’est nécessaire.
             </p>
             <p className="mt-4 text-muted-foreground leading-relaxed">
               Notre mission : rendre la gestion locative plus sereine, plus
-              efficace et plus humaine \u2014 gr\u00e2ce \u00e0 l\u2019IA.
+              efficace et plus humaine — grâce à l’IA.
             </p>
           </div>
         </div>

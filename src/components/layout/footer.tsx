@@ -9,7 +9,7 @@ const FOOTER_LINKS = {
     { href: "/plans/pro", label: "Plan Pro" },
   ],
   Entreprise: [
-    { href: "/a-propos", label: "\u00c0 propos" },
+    { href: "/a-propos", label: "À propos" },
     { href: "/contact", label: "Contact" },
   ],
 };
@@ -25,8 +25,8 @@ export function Footer() {
               <span className="text-lg font-bold">Alfred</span>
             </Link>
             <p className="mt-3 max-w-sm text-sm text-muted-foreground">
-              Votre concierge IA pour locations courte dur\u00e9e. R\u00e9ponses
-              automatiques 24h/24, z\u00e9ro configuration, transparence totale.
+              Votre concierge IA pour locations courte durée. Réponses
+              automatiques 24h/24, zéro configuration, transparence totale.
             </p>
           </div>
 
@@ -52,7 +52,7 @@ export function Footer() {
         <Separator className="my-8" />
 
         <p className="text-center text-sm text-muted-foreground">
-          &copy; {new Date().getFullYear()} Alfred. Tous droits r\u00e9serv\u00e9s.
+          &copy; {new Date().getFullYear()} Alfred. Tous droits réservés.
         </p>
       </div>
     </footer>

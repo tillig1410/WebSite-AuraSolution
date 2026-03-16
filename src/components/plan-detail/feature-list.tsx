@@ -10,7 +10,7 @@ export function FeatureList({ features }: FeatureListProps) {
     <section className="py-16 sm:py-20">
       <div className="mx-auto max-w-2xl px-4 sm:px-6 lg:px-8">
         <h2 className="mb-8 text-2xl font-bold text-foreground">
-          Fonctionnalit\u00e9s incluses
+          Fonctionnalités incluses
         </h2>
 
         <div className="space-y-4">

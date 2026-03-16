@@ -13,7 +13,7 @@ export function FeaturesOverview() {
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
             Alfred automatise la communication avec vos voyageurs sans vous
-            remplacer. Vous restez toujours inform\u00e9 et aux commandes.
+            remplacer. Vous restez toujours informé et aux commandes.
           </p>
         </div>
 

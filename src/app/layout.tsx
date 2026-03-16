@@ -5,11 +5,11 @@ import { Footer } from "@/components/layout/footer";
 
 export const metadata: Metadata = {
   title: {
-    default: "Alfred — Concierge IA pour locations courte dur\u00e9e",
+    default: "Alfred — Concierge IA pour locations courte durée",
     template: "%s | Alfred",
   },
   description:
-    "Alfred r\u00e9pond automatiquement \u00e0 vos voyageurs 24h/24 sur WhatsApp, Messenger, Telegram et SMS. Z\u00e9ro configuration, transparence totale.",
+    "Alfred répond automatiquement à vos voyageurs 24h/24 sur WhatsApp, Messenger, Telegram et SMS. Zéro configuration, transparence totale.",
 };
 
 export default function RootLayout({

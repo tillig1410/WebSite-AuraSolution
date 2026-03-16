@@ -13,7 +13,7 @@ export function ChannelsBar() {
     <section className="border-y bg-white py-12">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <p className="mb-8 text-center text-sm font-medium uppercase tracking-wider text-muted-foreground">
-          Alfred r\u00e9pond l\u00e0 o\u00f9 sont vos voyageurs
+          Alfred répond là où sont vos voyageurs
         </p>
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
           {CHANNELS.map((channel) => (
