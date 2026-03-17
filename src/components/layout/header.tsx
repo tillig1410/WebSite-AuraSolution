@@ -1,16 +1,18 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState, useEffect } from "react";
-import { Menu, X, Bot } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/sheet";
 
 const NAV_LINKS = [
   { href: "/", label: "Accueil" },
+  { href: "/#comment-ca-marche", label: "Comment ça marche" },
   { href: "/#fonctionnalites", label: "Fonctionnalités" },
   { href: "/#tarifs", label: "Tarifs" },
-  { href: "/a-propos", label: "À propos" },
+  { href: "/#faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -28,14 +30,20 @@ export function Header() {
     <header
       className={`sticky top-0 z-50 w-full transition-all duration-300 ${
         scrolled
-          ? "bg-white/80 backdrop-blur-md shadow-sm"
-          : "bg-transparent"
+          ? "border-b border-border/60 bg-background/95 shadow-sm backdrop-blur-md"
+          : "bg-background/80 backdrop-blur-sm"
       }`}
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" className="flex items-center gap-2">
-          <Bot className="h-7 w-7 text-primary" />
-          <span className="text-xl font-bold text-foreground">Alfred</span>
+          <Image
+            src="/images/alfred-logo.png"
+            alt="Alfred"
+            width={120}
+            height={40}
+            className="h-10 w-auto object-contain"
+            priority
+          />
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
@@ -51,18 +59,23 @@ export function Header() {
         </nav>
 
         <div className="hidden md:block">
-          <Link href="/#tarifs" className={buttonVariants()}>
+          <Link
+            href="/#tarifs"
+            className={buttonVariants({
+              size: "sm",
+              className:
+                "bg-primary font-medium text-primary-foreground shadow-md shadow-primary/20 hover:bg-primary/90",
+            })}
+          >
             Essayer Alfred
           </Link>
         </div>
 
         <Sheet open={open} onOpenChange={setOpen}>
-          <SheetTrigger
-            className="inline-flex h-8 w-8 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-muted hover:text-foreground md:hidden"
-          >
+          <SheetTrigger className="inline-flex h-8 w-8 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-muted hover:text-foreground md:hidden">
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </SheetTrigger>
-          <SheetContent side="right" className="w-72">
+          <SheetContent side="right" className="w-72 border-border/50 bg-card">
             <SheetTitle className="sr-only">Menu de navigation</SheetTitle>
             <nav className="mt-8 flex flex-col gap-4">
               {NAV_LINKS.map((link) => (
@@ -78,7 +91,10 @@ export function Header() {
               <Link
                 href="/#tarifs"
                 onClick={() => setOpen(false)}
-                className={buttonVariants({ className: "mt-4" })}
+                className={buttonVariants({
+                  className:
+                    "mt-4 bg-primary text-primary-foreground hover:bg-primary/90",
+                })}
               >
                 Essayer Alfred
               </Link>
