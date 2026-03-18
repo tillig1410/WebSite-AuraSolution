@@ -80,6 +80,7 @@ export const MAIN_FEATURES = [
       "Collez l’URL de votre annonce Airbnb. Alfred scrape automatiquement les photos, la description, les équipements et les règles. Votre assistant est prêt en moins de 2 minutes.",
     color: "text-purple-600",
     bgColor: "bg-accent/10",
+    image: "/images/feature-onboarding.png",
   },
   {
     icon: Eye,
@@ -88,6 +89,7 @@ export const MAIN_FEATURES = [
       "Alfred répond 24h/24 aux voyageurs sans intervention. Vous gardez la main : historique complet, intervention à tout moment, notifications en temps réel.",
     color: "text-primary",
     bgColor: "bg-primary/15",
+    image: "/images/feature-supervision.png",
   },
   {
     icon: Camera,
@@ -96,6 +98,7 @@ export const MAIN_FEATURES = [
       "Le voyageur envoie une photo d’un équipement en panne. L’IA identifie le problème et guide étape par étape, avec des recommandations hyper-locales.",
     color: "text-rose-600",
     bgColor: "bg-rose-500/10",
+    image: "/images/feature-troubleshooting.png",
   },
 ];
 

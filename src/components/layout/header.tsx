@@ -39,9 +39,9 @@ export function Header() {
           <Image
             src="/images/alfred-logo.png"
             alt="Alfred"
-            width={120}
-            height={40}
-            className="h-10 w-auto object-contain"
+            width={240}
+            height={80}
+            className="h-16 md:h-20 w-auto object-contain mix-blend-multiply"
             priority
           />
         </Link>

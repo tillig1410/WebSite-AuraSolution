@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(cp -r ~/.claude/skills/temp-skills/skills/canvas-design ~/.claude/skills/)",
+      "Bash(rm -rf ~/.claude/skills/temp-skills)",
+      "Bash(cp -r ~/.claude/skills/temp-skills/skills/frontend-design ~/.claude/skills/)",
+      "Bash(npm run:*)",
+      "Bash(python3 -c \":*)",
+      "Bash(python -c \":*)",
+      "Bash(node -e \":*)"
+    ]
+  }
+}

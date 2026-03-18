@@ -29,9 +29,9 @@ export function Footer() {
               <Image
                 src="/images/alfred-logo.png"
                 alt="Alfred"
-                width={100}
-                height={34}
-                className="h-9 w-auto object-contain"
+                width={150}
+                height={50}
+                className="h-12 w-auto object-contain mix-blend-multiply"
               />
             </Link>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">

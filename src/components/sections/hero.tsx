@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { buttonVariants } from "@/components/ui/button";
 import { Bot, ArrowRight, Sparkles } from "lucide-react";
+import { ChatSimulation } from "@/components/ui/chat-simulation";
 
 export function Hero() {
   return (
@@ -102,51 +103,34 @@ export function Hero() {
             </div>
           </div>
 
-          {/* Right — hero image */}
-          <div className="animate-float relative mx-auto w-full max-w-lg">
-            {/* Floating badges */}
-            <div className="animate-float-delayed absolute -left-4 top-10 z-10 hidden rounded-xl border border-border bg-background px-3 py-2 shadow-lg lg:block">
-              <p className="text-xs font-semibold text-emerald-600">⚡ Répondu en 2s</p>
+          {/* Right — Visuals */}
+          <div className="animate-float relative mx-auto w-full max-w-lg lg:max-w-none lg:pl-12 lg:pr-4 py-6">
+            {/* Floating badges moved to the right */}
+            <div className="animate-float-delayed absolute -right-12 top-20 z-30 hidden rounded-xl border border-border bg-background px-4 py-3 shadow-lg lg:block xl:-right-16 xl:top-24">
+              <p className="text-sm font-semibold text-emerald-600">⚡ Répondu en 2s</p>
             </div>
-            <div className="animate-float-delayed absolute -bottom-4 right-4 z-10 hidden rounded-xl border border-border bg-background px-3 py-2 shadow-lg lg:block">
-              <p className="text-xs font-semibold text-primary">⭐ 4.9/5 voyageurs</p>
+            <div className="animate-float-delayed absolute -right-10 bottom-16 z-30 hidden rounded-xl border border-border bg-background px-4 py-3 shadow-lg lg:block xl:-right-14 xl:bottom-12">
+              <p className="text-sm font-semibold text-primary">⭐ 4.9/5 voyageurs</p>
             </div>
 
             {/* Glow ring behind image */}
-            <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-primary/15 via-transparent to-accent/15 blur-2xl" />
+            <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-primary/15 via-transparent to-accent/15 blur-2xl z-0" />
 
-            {/* Hero image */}
-            <div className="relative overflow-hidden rounded-3xl border border-border/50 shadow-2xl">
+            {/* Main Hero image */}
+            <div className="relative z-10 overflow-hidden rounded-3xl border border-border/50 shadow-2xl">
               <Image
                 src="/images/alfred-hero.png"
-                alt="Voyageur communiquant avec Alfred, le concierge IA"
+                alt="Voyageur communiquant avec Alfred"
                 width={600}
                 height={600}
                 className="w-full object-cover"
                 priority
               />
-              {/* Chat overlay at the bottom */}
-              <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-background/95 via-background/60 to-transparent p-4 pt-12">
-                <div className="flex items-center gap-3 rounded-2xl border border-border/60 bg-background/90 px-4 py-3 shadow-lg backdrop-blur-sm">
-                  <div className="relative flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary/15 ring-2 ring-primary/30">
-                    <Bot className="h-4 w-4 text-primary" />
-                    <span className="absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 rounded-full border-2 border-background bg-emerald-500" />
-                  </div>
-                  <div className="flex-1 min-w-0">
-                    <p className="text-xs font-semibold text-foreground">Alfred répond instantanément</p>
-                    <p className="truncate text-xs text-muted-foreground">Le Wi-Fi est « MaisonDuLac2024 »… 🏠</p>
-                  </div>
-                  <span className="flex gap-1">
-                    {[0, 150, 300].map((delay) => (
-                      <span
-                        key={delay}
-                        className="inline-block h-1.5 w-1.5 rounded-full bg-primary/60 animate-bounce"
-                        style={{ animationDelay: `${delay}ms` }}
-                      />
-                    ))}
-                  </span>
-                </div>
-              </div>
+            </div>
+
+            {/* Overlaid Chat Simulation (Moved to left, restored size) */}
+            <div className="absolute -bottom-10 -left-2 sm:-bottom-16 sm:-left-8 md:-left-12 lg:-left-20 z-40 origin-bottom-left scale-[0.65] sm:scale-75 md:scale-90 lg:scale-[0.85] xl:scale-95 drop-shadow-2xl transition-all duration-300 hover:-translate-y-2">
+              <ChatSimulation />
             </div>
           </div>
         </div>
